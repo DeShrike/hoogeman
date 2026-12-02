@@ -191,7 +191,7 @@ function App() {
 
           <div className="d-flex ms-auto mymenu">
             <div className="nav-item d-block"><a href="#home">Accueil</a></div>
-            <div className="nav-item d-block"><a href="#info">À propos</a></div>
+            <div className="nav-item d-block"><a href="#info">À&nbsp;propos</a></div>
             <div className="nav-item d-block"><a href="#acts">Numéros</a></div>
             <div className="nav-item d-block"><a href="#contact">Contact</a></div>
           </div>
