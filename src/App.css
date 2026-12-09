@@ -889,8 +889,10 @@ body {
     margin-left: 0;
     padding-right: 0;
     text-align: center;
+    max-width: 100%;
   }
 
+  /*
   .contact-title,
   .contact-text,
   .contact-subtitle,
@@ -898,6 +900,11 @@ body {
   .contact-info {
     text-align: center;
   }
+  .button-wrapper{
+    justify-content:center !important;
+    align-items:center !important;
+  }
+*/
 }
 
 @media (max-width: 767px) {
@@ -1113,7 +1120,6 @@ body {
     font-size: 0.85rem;
   }
 }
-
 
 
 .button-wrapper {

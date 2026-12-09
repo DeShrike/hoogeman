@@ -366,7 +366,7 @@ function App() {
             <p className="contact-description">
               Vertel ons uw plannen & wij maken er magie van!
             </p>
-
+ 
             <div className="button-wrapper">
               <a href="https://www.hoogeman.be/downloads/Brochure_Hoogeman_web_NL.pdf" className="btn-download" target="_blank">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
