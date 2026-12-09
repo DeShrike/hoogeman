@@ -1113,3 +1113,52 @@ body {
     font-size: 0.85rem;
   }
 }
+
+
+
+.button-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 0px;
+  justify-content: flex-end;
+  align-items: end;
+}
+
+.btn-download {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px; /* Ruimte tussen icoon en tekst */
+  
+  /* Voorkomt dat tekst op twee regels komt */
+  white-space: nowrap; 
+  
+  /* Flexibele tekstgrootte: minimaal 14px, schaalt mee, maximaal 16px */
+  /* font-size: clamp(0.875rem, 1.5vw, 1rem);  */
+  /* font-weight: 600; */
+  font-family: 'League Gothic', sans-serif;
+  letter-spacing: 1px;
+  line-height: 1.1;
+  font-weight: 400;
+  text-transform: uppercase;
+
+  text-align:right;
+  padding: 12px 20px;
+  max-width: 100%; /* Zorgt dat de knop op mobiel nooit buiten het scherm steekt */
+  background-color:  var(--white-bg);
+  color: var(--light-blue);
+  text-decoration: none;
+  border-radius: 6px;
+  transition: background-color 0.2s ease;
+  border: 1px solid white;
+}
+
+.btn-download:hover {
+  background-color:  var(--light-blue);
+  color: var(--white-text);
+}
+
+/* Zorgt dat het icoon nooit wordt samengedrukt op kleine schermen */
+.btn-download svg {
+  flex-shrink: 0;
+}
